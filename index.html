@@ -103,7 +103,7 @@ function hit(k,v){if(!LOCAL||!v)return;const o=DB.stats[k];o[v]=(o[v]||0)+1;save
 const th=store.g("lla_theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=th;
 $("#th").onclick=()=>{const n=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=n;store.s("lla_theme",n)};
 $("#lang").value=L;$("#lang").onchange=e=>{L=e.target.value;store.s("lla_lang",L);chrome();route()};
-function chrome(){document.documentElement.lang=L;const h=location.hash;$("#nav").innerHTML=[["#/","home"],["#/industries","browse"],["#/about","about"],["#/contact","contact"]].map(([u,k])=>`<a href="${u}" class="${h===u||(!h&&u==="#/")?"on":""}">${t(k)}</a>`).join("");$("#foot").innerHTML=`<span>© ${new Date().getFullYear()}369 Lanka. ${t("rights")}</span><a href="#/about">${t("about")}</a><a href="#/contact">${t("contact")}</a><a href="#/privacy">${t("privacy")}</a><a href="#/terms">${t("terms")}</a>`}
+function chrome(){document.documentElement.lang=L;const h=location.hash;$("#nav").innerHTML=[["#/","home"],["#/industries","browse"],["#/about","about"],["#/contact","contact"]].map(([u,k])=>`<a href="${u}" class="${h===u||(!h&&u==="#/")?"on":""}">${t(k)}</a>`).join("");$("#foot").innerHTML=`<span>© ${new Date().getFullYear()} 369 Lanka. ${t("rights")}</span><a href="#/about">${t("about")}</a><a href="#/contact">${t("contact")}</a><a href="#/privacy">${t("privacy")}</a><a href="#/terms">${t("terms")}</a>`}
 /* ---------- components ---------- */
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
 const safeImg=u=>/^(data:image\/(jpeg|png|webp);base64,|https:\/\/)/.test(u||"")?u:"";
