@@ -289,5 +289,18 @@ document.addEventListener("change",e=>{const el=e.target;if(me()&&["af","pf","gd
 addEventListener("hashchange",route);
 (async()=>{try{const x=window.indexedDB&&await idb.get(K);if(x&&x.v===1){DB=x;LOCAL=x}}catch(e){}await loadPublic();expireAds();route()})();
 </script>
+ <style>
+#lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:16px}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:90vh;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+#lb button{position:absolute;background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:1.4rem;cursor:pointer}
+#lb .x{top:14px;right:14px}#lb .p{left:14px}#lb .n{right:14px}
+.ad img.cv,article img{cursor:zoom-in}
+</style>
+<script>
+(()=>{let L=[],i=0;const b=document.createElement("div");b.id="lb";b.innerHTML='<button class="x" aria-label="Close">✕</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button>';document.body.appendChild(b);
+const im=b.querySelector("img"),show=()=>{im.src=L[i];b.classList.add("on");b.querySelectorAll(".p,.n").forEach(x=>x.style.display=L.length>1?"":"none")},close=()=>b.classList.remove("on"),step=d=>{i=(i+d+L.length)%L.length;show()};
+document.addEventListener("click",e=>{const t=e.target;if(t.tagName==="IMG"&&t.closest("article")&&!t.closest("#lb")){L=[...t.closest("article").querySelectorAll("img")].map(x=>x.currentSrc||x.src);i=Math.max(0,L.indexOf(t.currentSrc||t.src));show()}else if(t===b||t.classList.contains("x"))close();else if(t.classList.contains("p"))step(-1);else if(t.classList.contains("n"))step(1)});
+addEventListener("keydown",e=>{if(!b.classList.contains("on"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)})})();
+</script>
 </body>
 </html>
