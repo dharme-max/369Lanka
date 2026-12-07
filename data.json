@@ -1,0 +1,866 @@
+{
+ "v": 1,
+ "ads": [
+  {
+   "id": "demo1",
+   "demo": 1,
+   "name": "DEMO – Home Bakery example",
+   "ind": "food-and-beverage",
+   "sub": "Home Bakery",
+   "d": "Kandy",
+   "town": "t3",
+   "loc": "",
+   "desc": "Demonstration record to show the layout. Not a real business.",
+   "ds": "",
+   "dt": "",
+   "prod": "",
+   "hours": "",
+   "wa": "",
+   "tel": "",
+   "fb": "",
+   "ig": "",
+   "web": "",
+   "img": "",
+   "status": "Published",
+   "start": "2000-01-01",
+   "exp": "2099-12-31",
+   "pri": 1,
+   "fexp": "",
+   "created": "2026-12-07"
+  },
+  {
+   "id": "demo2",
+   "demo": 1,
+   "name": "DEMO – Web Design example",
+   "ind": "it-and-services",
+   "sub": "Web Design",
+   "d": "Colombo",
+   "town": "t0",
+   "loc": "",
+   "desc": "Demonstration record to show the layout. Not a real business.",
+   "ds": "",
+   "dt": "",
+   "prod": "",
+   "hours": "",
+   "wa": "",
+   "tel": "",
+   "fb": "",
+   "ig": "",
+   "web": "",
+   "img": "",
+   "status": "Published",
+   "start": "2000-01-01",
+   "exp": "2099-12-31",
+   "pri": 0,
+   "fexp": "",
+   "created": "2026-12-07"
+  },
+  {
+   "id": "demo3",
+   "demo": 1,
+   "name": "DEMO – Homestay example",
+   "ind": "hotel-and-hospitality",
+   "sub": "Homestay",
+   "d": "Galle",
+   "town": "t6",
+   "loc": "",
+   "desc": "Demonstration record to show the layout. Not a real business.",
+   "ds": "",
+   "dt": "",
+   "prod": "",
+   "hours": "",
+   "wa": "",
+   "tel": "",
+   "fb": "",
+   "ig": "",
+   "web": "",
+   "img": "",
+   "status": "Published",
+   "start": "2000-01-01",
+   "exp": "2099-12-31",
+   "pri": 0,
+   "fexp": "",
+   "created": "2026-12-07"
+  },
+  {
+   "id": "amxd6w9qf",
+   "name": "Gateway",
+   "ind": "food-and-beverage",
+   "sub": "Home Bakery",
+   "d": "Colombo",
+   "town": "",
+   "loc": "ooo",
+   "hours": "9999",
+   "wa": "000999999999",
+   "tel": "119",
+   "fb": "",
+   "ig": "",
+   "web": "",
+   "start": "2026-12-07",
+   "exp": "2027-01-06",
+   "pri": 0,
+   "fexp": "",
+   "desc": "this is sample in colombo",
+   "ds": "",
+   "dt": "",
+   "prod": "",
+   "img": "",
+   "gal": [],
+   "created": "2026-12-07",
+   "status": "Published"
+  }
+ ],
+ "towns": [
+  {
+   "id": "t0",
+   "d": "Colombo",
+   "n": "Colombo",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t1",
+   "d": "Gampaha",
+   "n": "Gampaha",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t2",
+   "d": "Kalutara",
+   "n": "Kalutara",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t3",
+   "d": "Kandy",
+   "n": "Kandy",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t4",
+   "d": "Matale",
+   "n": "Matale",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t5",
+   "d": "Nuwara Eliya",
+   "n": "Nuwara Eliya",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t6",
+   "d": "Galle",
+   "n": "Galle",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t7",
+   "d": "Matara",
+   "n": "Matara",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t8",
+   "d": "Hambantota",
+   "n": "Hambantota",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t9",
+   "d": "Jaffna",
+   "n": "Jaffna",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t10",
+   "d": "Kilinochchi",
+   "n": "Kilinochchi",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t11",
+   "d": "Mannar",
+   "n": "Mannar",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t12",
+   "d": "Mullaitivu",
+   "n": "Mullaitivu",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t13",
+   "d": "Vavuniya",
+   "n": "Vavuniya",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t14",
+   "d": "Batticaloa",
+   "n": "Batticaloa",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t15",
+   "d": "Ampara",
+   "n": "Ampara",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t16",
+   "d": "Trincomalee",
+   "n": "Trincomalee",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t17",
+   "d": "Kurunegala",
+   "n": "Kurunegala",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t18",
+   "d": "Puttalam",
+   "n": "Puttalam",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t19",
+   "d": "Anuradhapura",
+   "n": "Anuradhapura",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t20",
+   "d": "Polonnaruwa",
+   "n": "Polonnaruwa",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t21",
+   "d": "Badulla",
+   "n": "Badulla",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t22",
+   "d": "Monaragala",
+   "n": "Monaragala",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t23",
+   "d": "Ratnapura",
+   "n": "Ratnapura",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  },
+  {
+   "id": "t24",
+   "d": "Kegalle",
+   "n": "Kegalle",
+   "ns": "",
+   "nt": "",
+   "on": 1
+  }
+ ],
+ "inds": [
+  {
+   "id": "food-and-beverage",
+   "n": "Food & Beverage",
+   "ns": "",
+   "nt": "",
+   "ic": "🍽️",
+   "ds": "Home bakeries, catering, cafés and more",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Home Bakery",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Lunch Packets",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Cloud Kitchen",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Catering Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Small Café / Juice Bar",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Processed Food",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Spice & Tea Packaging",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Sample",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "salon-and-personal-services",
+   "n": "Salon & Personal Services",
+   "ns": "",
+   "nt": "",
+   "ic": "💇",
+   "ds": "Hair, beauty, nails and grooming",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Hair Salon",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Beauty Parlour",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Nail Studio",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Barber Shop",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Natural / Herbal Beauty Products",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "hotel-and-hospitality",
+   "n": "Hotel & Hospitality",
+   "ns": "",
+   "nt": "",
+   "ic": "🏨",
+   "ds": "Stays, tours and guides",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Boutique Hotel",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Homestay",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Guesthouse",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Eco-Tourism Lodge",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Tour Guiding",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Tuk-Tuk Tours",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "health-and-wellness",
+   "n": "Health & Wellness",
+   "ns": "",
+   "nt": "",
+   "ic": "🌿",
+   "ds": "Pharmacy, fitness, herbal and farming",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Pharmacy",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Ayurvedic / Herbal Products",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Fitness Centre / Gym",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Pet Care / Grooming",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Organic Farming",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Mushroom Farming",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "transport-and-logistics",
+   "n": "Transport & Logistics",
+   "ns": "",
+   "nt": "",
+   "ic": "🚚",
+   "ds": "Delivery, repair and ride services",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Tuk-Tuk Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Cargo Delivery",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Port / Warehousing Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Vehicle Repair",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Ride-Hailing Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "textiles-and-apparel",
+   "n": "Textiles & Apparel",
+   "ns": "",
+   "nt": "",
+   "ic": "🧵",
+   "ds": "Garments, tailoring and brands",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Garment Manufacturing",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Tailoring / Alterations",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Clothing Brands",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Accessories / Trims",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "agriculture-and-agro-processing",
+   "n": "Agriculture & Agro-Processing",
+   "ns": "",
+   "nt": "",
+   "ic": "🌾",
+   "ds": "Tea, rubber, coconut, spices, rice, fisheries",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Tea",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Rubber",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Coconut",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Spices",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Rice",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Fisheries",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Organic Farming",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "it-and-services",
+   "n": "IT & Services",
+   "ns": "",
+   "nt": "",
+   "ic": "💻",
+   "ds": "Software, web, marketing and training",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Software Development",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "BPO / KPO",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Web Design",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Digital Marketing",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Freelance Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "IT Training",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "retail-and-e-commerce",
+   "n": "Retail & E-Commerce",
+   "ns": "",
+   "nt": "",
+   "ic": "🛍️",
+   "ds": "Online stores and wholesale",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Online Stores",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Reselling / Second-Hand Products",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Wholesale Consumer Goods",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Wholesale Durable Goods",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "construction-and-engineering",
+   "n": "Construction & Engineering",
+   "ns": "",
+   "nt": "",
+   "ic": "🏗️",
+   "ds": "Civil, materials, plumbing, electrical",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Civil Engineering",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Building Materials",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Plumbing Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Electrical Services",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "n": "Education",
+   "ns": "",
+   "nt": "",
+   "ic": "🎓",
+   "ds": "Tuition, coaching and training",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Online Tuition",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Coaching Centres",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "IT Training",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "entertainment-and-media",
+   "n": "Entertainment & Media",
+   "ns": "",
+   "nt": "",
+   "ic": "📸",
+   "ds": "Photography, content and events",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Event Photography",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Wedding Photography",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "YouTube / Content Creation",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Event Planning",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "id": "manufacturing",
+   "n": "Manufacturing",
+   "ns": "",
+   "nt": "",
+   "ic": "🏭",
+   "ds": "Ceramics, rubber, electronics, engineering",
+   "on": 1,
+   "subs": [
+    {
+     "n": "Ceramics",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Rubber Products",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Electronics Assembly",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Automotive Components",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    },
+    {
+     "n": "Light Engineering",
+     "ns": "",
+     "nt": "",
+     "on": 1
+    }
+   ]
+  }
+ ],
+ "set": {
+  "max": 6,
+  "demo": true
+ }
+}
